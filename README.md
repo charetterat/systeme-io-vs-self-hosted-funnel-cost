@@ -1,11 +1,11 @@
 # Systeme.io vs Self-Hosted Funnel, Email & Course Stack (2026 Cost Breakdown) (updated 2026-12-21)
 
-> Verified 2026-12-21 Systeme.io plan limits and monthly USD pricing compared against assembling Mautic, Listmonk, Ghost, and WordPress on your own VPS.
+> Systeme.io costs $0–$97/month: choose Free up to 2,000 contacts, and compare Startup at $17/month for a 5,000-contact list with a self-hosted stack before paying for more capacity. Self-host only when you already operate Linux, email deliverability, and backups. Public prices verified 2026-12-21.
 
-Running an online funnel, email newsletter, and digital course business usually forces a choice between two paths: an all-in-one hosted suite like Systeme.io ($0 to $97/month with unlimited email sends and 0% transaction fees), or a self-hosted open-source stack (Mautic or Listmonk for email, Ghost or WordPress for sites and memberships, plus SMTP relay and VPS ops). Every Systeme.io tier limit, price, and open-source repository below was verified on 2026-12-21.
+Running an online funnel, email newsletter, and digital course business usually forces a choice between two paths: an all-in-one hosted suite like Systeme.io ($0 to $97/month with unlimited email sends and 0% transaction fees), or a self-hosted open-source stack (Mautic or Listmonk for email, Ghost or WordPress for sites and memberships, plus SMTP relay and VPS ops). Every Systeme.io tier limit, price, and open-source repository below was verified on 2026-12-21. Decision rule: at 2,000 contacts or fewer, choose Systeme.io Free; from 2,001–5,000 contacts, use the published $17/month Startup price as the comparison baseline and self-host only when existing operations capacity absorbs the 4–8 setup hours and ongoing maintenance. At larger lists, compare the published $47/month Webinar and $97/month Unlimited tiers before adding another service. Refund terms, buyer-specific taxes, and post-2026-12-21 price changes are unknown and should be checked before purchase.
 
 > [!NOTE]
-> Compiled from official public pricing pages and upstream GitHub repositories as of 2026-12-21 — list prices are in USD before tax and subject to vendor changes.
+> Compiled from official public pricing pages and upstream GitHub repositories as of 2026-12-21 — list prices are in USD before tax and subject to vendor changes. Refund terms, buyer-specific taxes, and post-2026-12-21 price changes are unknown.
 
 ## Contents
 
@@ -39,6 +39,8 @@ If you prefer owning the database and avoiding SaaS contact-tier ceilings, these
 ## 🧮 Break-Even Math: When Hosted Beats Self-Hosted
 
 Compare total cost of ownership (cash + engineering hours) before committing to either path. Self-hosting saves subscription spend at scale only if your team already operates Linux, DNS/DKIM/DMARC, and database backups.
+
+**Decision rule:** choose Free for up to 2,000 contacts; use the $17/month Startup tier for a 5,000-contact comparison; and validate the 4–8 hour setup estimate plus ongoing deliverability work before replacing a flat monthly plan with self-hosted components. Custom refund terms and buyer-specific tax treatment are unknown.
 
 | Project | What it is | Tags |
 |---|---|---|
